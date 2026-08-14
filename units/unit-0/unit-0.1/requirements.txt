@@ -1,0 +1,2 @@
+smolagents>=1.9.0
+litellm>=1.60.0
